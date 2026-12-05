@@ -7,7 +7,7 @@
       "Comedy"
     ],
     "imdbRating": "8.4",
-    "imdbVotes": 10903,
+    "imdbVotes": 11376,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/463303/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "22 Dec 2009",
@@ -30,7 +30,7 @@
       "Thriller"
     ],
     "imdbRating": "6.5",
-    "imdbVotes": 8251,
+    "imdbVotes": 9100,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/478342/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "21 Oct 2026",
@@ -54,7 +54,7 @@
       "Science Fiction"
     ],
     "imdbRating": "5.9",
-    "imdbVotes": 7949,
+    "imdbVotes": 7781,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/472726/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "19 Aug 2025",
@@ -78,7 +78,7 @@
       "Drama"
     ],
     "imdbRating": "6.2",
-    "imdbVotes": 7966,
+    "imdbVotes": 8600,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482229/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "30 Nov 2023",
@@ -102,7 +102,7 @@
       "Science Fiction"
     ],
     "imdbRating": "6.7",
-    "imdbVotes": 9046,
+    "imdbVotes": 8922,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482230/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "26 May 2026",
@@ -119,53 +119,6 @@
   },
   {
     "category": "Trending Movies",
-    "director": "S. S. Rajamouli",
-    "genre": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "imdbRating": "8.2",
-    "imdbVotes": 10835,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482520/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "26 Apr 2017",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482520/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482520/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "Bāhubali 2: The Conclusion (2017)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
-    "director": "S. S. Rajamouli",
-    "genre": [
-      "Action",
-      "Drama"
-    ],
-    "imdbRating": "8.0",
-    "imdbVotes": 10826,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/480610/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "08 Jul 2015",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/480610/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "The young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/480610/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "Bāhubali: The Beginning (2015)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
     "director": "Balaji Tharaneetharan",
     "genre": [
       "Drama",
@@ -173,7 +126,7 @@
       "Action"
     ],
     "imdbRating": "9.2",
-    "imdbVotes": 12041,
+    "imdbVotes": 12342,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/467632/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "30 Sep 2026",
@@ -196,7 +149,7 @@
       "Thriller"
     ],
     "imdbRating": "7.8",
-    "imdbVotes": 10618,
+    "imdbVotes": 9908,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/467184/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "27 May 2026",
@@ -219,7 +172,7 @@
       "War"
     ],
     "imdbRating": "7.0",
-    "imdbVotes": 9077,
+    "imdbVotes": 9390,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481700/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "24 Sep 2026",
@@ -242,7 +195,7 @@
       "Thriller"
     ],
     "imdbRating": "7.5",
-    "imdbVotes": 9619,
+    "imdbVotes": 10297,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480629/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "27 Oct 2026",
@@ -259,29 +212,6 @@
   },
   {
     "category": "Trending Movies",
-    "director": "Carlson Young",
-    "genre": [
-      "Romance",
-      "Comedy"
-    ],
-    "imdbRating": "6.2",
-    "imdbVotes": 8405,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482516/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "10 Nov 2026",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482516/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482516/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "Clashing Through the Snow (2026)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
     "director": "Nitesh Tiwari",
     "genre": [
       "Drama",
@@ -289,7 +219,7 @@
       "Comedy"
     ],
     "imdbRating": "8.3",
-    "imdbVotes": 10865,
+    "imdbVotes": 11047,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/469663/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "20 Dec 2016",
@@ -306,13 +236,37 @@
   },
   {
     "category": "Trending Movies",
+    "director": "Arun Matheswaran",
+    "genre": [
+      "Romance",
+      "Action",
+      "Drama"
+    ],
+    "imdbRating": "7.7",
+    "imdbVotes": 10261,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482927/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "05 Aug 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482927/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482927/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "DC (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
     "director": "Sudhi Maddison",
     "genre": [
       "Comedy",
       "Fantasy"
     ],
     "imdbRating": "7.2",
-    "imdbVotes": 9825,
+    "imdbVotes": 9923,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/478341/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "24 Sep 2026",
@@ -336,7 +290,7 @@
       "Thriller"
     ],
     "imdbRating": "8.2",
-    "imdbVotes": 10543,
+    "imdbVotes": 10542,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/463276/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "04 Dec 2025",
@@ -360,7 +314,7 @@
       "Thriller"
     ],
     "imdbRating": "8.2",
-    "imdbVotes": 10988,
+    "imdbVotes": 10645,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/463266/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "17 Mar 2026",
@@ -384,7 +338,7 @@
       "Mystery"
     ],
     "imdbRating": "8.2",
-    "imdbVotes": 10688,
+    "imdbVotes": 11222,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482519/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "10 Nov 2022",
@@ -409,7 +363,7 @@
       "Crime"
     ],
     "imdbRating": "7.7",
-    "imdbVotes": 9811,
+    "imdbVotes": 9836,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480613/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "01 Oct 2026",
@@ -432,7 +386,7 @@
       "Comedy"
     ],
     "imdbRating": "7.5",
-    "imdbVotes": 10124,
+    "imdbVotes": 9831,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480616/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "10 Nov 2026",
@@ -455,7 +409,7 @@
       "Crime"
     ],
     "imdbRating": "3.2",
-    "imdbVotes": 4942,
+    "imdbVotes": 4245,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/466138/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "22 Oct 2026",
@@ -472,6 +426,29 @@
   },
   {
     "category": "Trending Movies",
+    "director": "William Eubank",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbRating": "8.5",
+    "imdbVotes": 10892,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482924/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "03 Nov 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482924/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482924/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Ghost Soldier (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
     "director": "Takashi Yamazaki",
     "genre": [
       "Science Fiction",
@@ -479,7 +456,7 @@
       "Action"
     ],
     "imdbRating": "7.7",
-    "imdbVotes": 10464,
+    "imdbVotes": 9885,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/473528/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "02 Nov 2026",
@@ -502,7 +479,7 @@
       "Drama"
     ],
     "imdbRating": "7.7",
-    "imdbVotes": 9939,
+    "imdbVotes": 9979,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480619/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "06 Aug 2026",
@@ -525,7 +502,7 @@
       "Thriller"
     ],
     "imdbRating": "7.1",
-    "imdbVotes": 9380,
+    "imdbVotes": 9604,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482514/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "22 Sep 2026",
@@ -549,7 +526,7 @@
       "Action"
     ],
     "imdbRating": "6.9",
-    "imdbVotes": 9513,
+    "imdbVotes": 9464,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482237/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "14 Jul 2026",
@@ -571,7 +548,7 @@
       "Drama"
     ],
     "imdbRating": "7.2",
-    "imdbVotes": 9714,
+    "imdbVotes": 9112,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481279/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "26 Nov 2026",
@@ -595,7 +572,7 @@
       "Adventure"
     ],
     "imdbRating": "7.6",
-    "imdbVotes": 10216,
+    "imdbVotes": 9676,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480609/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "17 Nov 2026",
@@ -619,7 +596,7 @@
       "Fantasy"
     ],
     "imdbRating": "7.0",
-    "imdbVotes": 9480,
+    "imdbVotes": 9545,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482523/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "01 Dec 2026",
@@ -636,30 +613,6 @@
   },
   {
     "category": "Trending Movies",
-    "director": "Olivia Wilde",
-    "genre": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "imdbRating": "7.5",
-    "imdbVotes": 10178,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482232/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "24 Jun 2026",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482232/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482232/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "The Invite (2026)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
     "director": "Nelson Dilipkumar",
     "genre": [
       "Action",
@@ -667,7 +620,7 @@
       "Drama"
     ],
     "imdbRating": "8.0",
-    "imdbVotes": 10687,
+    "imdbVotes": 10747,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/470402/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "13 Oct 2026",
@@ -690,7 +643,7 @@
       "Drama"
     ],
     "imdbRating": "7.5",
-    "imdbVotes": 9496,
+    "imdbVotes": 9660,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481701/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "13 Dec 2001",
@@ -715,7 +668,7 @@
       "Science Fiction"
     ],
     "imdbRating": "7.0",
-    "imdbVotes": 9081,
+    "imdbVotes": 9522,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/479847/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "25 Jun 2024",
@@ -738,7 +691,7 @@
       "Fantasy"
     ],
     "imdbRating": "6.4",
-    "imdbVotes": 8529,
+    "imdbVotes": 8393,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481513/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "13 May 2026",
@@ -760,7 +713,7 @@
       "Drama"
     ],
     "imdbRating": "8.3",
-    "imdbVotes": 11046,
+    "imdbVotes": 11130,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/477405/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "19 Dec 2007",
@@ -785,7 +738,7 @@
       "Fantasy"
     ],
     "imdbRating": "6.6",
-    "imdbVotes": 8785,
+    "imdbVotes": 8522,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482234/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "01 Dec 2026",
@@ -802,20 +755,93 @@
   },
   {
     "category": "Trending Movies",
-    "director": "Diego Enrique Osorno",
+    "director": "Mathimaran Pugazhendhi",
     "genre": [
-      "Documentary"
+      "Action",
+      "Drama"
     ],
-    "imdbRating": "7.0",
-    "imdbVotes": 9608,
+    "imdbRating": "7.6",
+    "imdbVotes": 10358,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482517/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "26 Nov 2026",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482517/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482928/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "09 Sep 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482928/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "status": "on",
-    "storyline": "Covers the 1994 Zapatista Army of National Liberation (EZLN) uprising, the figure of Subcomandante Marcos, and ongoing resistance in Chiapas.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482517/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "Marcos: Another World Is Possible (2026)",
+    "storyline": "A fishing captain applies his maritime knowledge in a traditional boat race along Tamil Nadu's coast during a festival, leading a six-person team against other crews.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482928/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Mandaadi (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
+    "director": "Gurmmeet Singh",
+    "genre": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "imdbRating": "7.2",
+    "imdbVotes": 9663,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482930/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "02 Sep 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482930/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482930/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Mirzapur: The Movie (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
+    "director": "Raja Karuppasamy",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "imdbRating": "8.9",
+    "imdbVotes": 11977,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482929/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "20 Aug 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482929/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "Two strangers are brought together at an unusual wedding where, in one night, too many surprises unfold and several lies are told, spiraling into chaos that changes everything.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482929/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Modha Rathri (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
+    "director": "Sundar C",
+    "genre": [
+      "Fantasy",
+      "Drama",
+      "Comedy"
+    ],
+    "imdbRating": "3.0",
+    "imdbVotes": 4579,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482926/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "05 Nov 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482926/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482926/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Mookuthi Amman 2 (2026)",
     "headers": {
       "referer": "https://play.roarzone.net/",
       "origin": "",
@@ -831,7 +857,7 @@
       "Drama"
     ],
     "imdbRating": "6.9",
-    "imdbVotes": 8828,
+    "imdbVotes": 8930,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480044/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "28 Oct 2026",
@@ -848,29 +874,6 @@
   },
   {
     "category": "Trending Movies",
-    "director": "Karan Johar",
-    "genre": [
-      "Drama",
-      "Romance"
-    ],
-    "imdbRating": "7.9",
-    "imdbVotes": 10228,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482235/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "10 Feb 2010",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482235/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "Rizwan Khan, a Muslim from the Borivali section of Mumbai, has Asperger's syndrome. He marries a Hindu single mother, Mandira, in San Francisco. After 9/11, Rizwan is detained by authorities at LAX who treat him as a terrorist because of his condition and his race.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482235/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "My Name Is Khan (2010)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
     "director": "Rajkumar Periasamy",
     "genre": [
       "Crime",
@@ -878,7 +881,7 @@
       "Thriller"
     ],
     "imdbRating": "7.8",
-    "imdbVotes": 10716,
+    "imdbVotes": 10335,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/479845/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "18 Nov 2026",
@@ -901,7 +904,7 @@
       "Thriller"
     ],
     "imdbRating": "7.8",
-    "imdbVotes": 10617,
+    "imdbVotes": 10470,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481278/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "12 May 2026",
@@ -925,7 +928,7 @@
       "Fantasy"
     ],
     "imdbRating": "8.4",
-    "imdbVotes": 11254,
+    "imdbVotes": 11294,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/477560/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "14 Jul 2026",
@@ -947,7 +950,7 @@
       "Horror"
     ],
     "imdbRating": "6.6",
-    "imdbVotes": 9132,
+    "imdbVotes": 8912,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481511/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "06 Oct 2026",
@@ -970,7 +973,7 @@
       "Drama"
     ],
     "imdbRating": "4.8",
-    "imdbVotes": 6879,
+    "imdbVotes": 6616,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480625/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "22 Sep 2026",
@@ -993,7 +996,7 @@
       "Comedy"
     ],
     "imdbRating": "4.0",
-    "imdbVotes": 5268,
+    "imdbVotes": 5309,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481276/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "11 Nov 2026",
@@ -1010,6 +1013,29 @@
   },
   {
     "category": "Trending Movies",
+    "director": "Buchi Babu Sana",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "imdbRating": "5.7",
+    "imdbVotes": 8000,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482925/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "02 Jun 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482925/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "In a village that doesn't officially exist, a laborer's unmatched athletic talent becomes his weapon to fight for his people's right to be recognized.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482925/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Peddi (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
     "director": "Rajkumar Hirani",
     "genre": [
       "Comedy",
@@ -1017,7 +1043,7 @@
       "Science Fiction"
     ],
     "imdbRating": "8.1",
-    "imdbVotes": 11121,
+    "imdbVotes": 10571,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481706/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "17 Dec 2014",
@@ -1041,7 +1067,7 @@
       "Comedy"
     ],
     "imdbRating": "7.2",
-    "imdbVotes": 9573,
+    "imdbVotes": 9933,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481698/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "08 Sep 2026",
@@ -1064,7 +1090,7 @@
       "Adventure"
     ],
     "imdbRating": "8.2",
-    "imdbVotes": 10944,
+    "imdbVotes": 10691,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482515/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "14 Mar 2026",
@@ -1088,7 +1114,7 @@
       "Adventure"
     ],
     "imdbRating": "7.2",
-    "imdbVotes": 9754,
+    "imdbVotes": 9609,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/470254/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "04 Nov 2026",
@@ -1112,7 +1138,7 @@
       "Drama"
     ],
     "imdbRating": "4.7",
-    "imdbVotes": 6448,
+    "imdbVotes": 6667,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/473527/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "14 Oct 2026",
@@ -1135,7 +1161,7 @@
       "Thriller"
     ],
     "imdbRating": "8.1",
-    "imdbVotes": 10680,
+    "imdbVotes": 10418,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/462895/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "08 Oct 2026",
@@ -1159,7 +1185,7 @@
       "Adventure"
     ],
     "imdbRating": "7.4",
-    "imdbVotes": 10214,
+    "imdbVotes": 9663,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/470078/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "15 Sep 2026",
@@ -1183,7 +1209,7 @@
       "Drama"
     ],
     "imdbRating": "7.8",
-    "imdbVotes": 10010,
+    "imdbVotes": 10252,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/463270/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "23 Mar 2022",
@@ -1208,7 +1234,7 @@
       "Action"
     ],
     "imdbRating": "8.1",
-    "imdbVotes": 10772,
+    "imdbVotes": 10969,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/482485/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "04 Nov 2026",
@@ -1225,29 +1251,6 @@
   },
   {
     "category": "Trending Movies",
-    "director": "Aaron Sorkin",
-    "genre": [
-      "Drama",
-      "Thriller"
-    ],
-    "imdbRating": "6.8",
-    "imdbVotes": 9010,
-    "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482518/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "releaseDate": "06 Oct 2026",
-    "sliderUrl": "https://play.roarzone.net/emby/Items/482518/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "status": "on",
-    "storyline": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
-    "streamUrl": "https://play.roarzone.net/emby/Videos/482518/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
-    "title": "The Social Reckoning (2026)",
-    "headers": {
-      "referer": "https://play.roarzone.net/",
-      "origin": "",
-      "user_agent": ""
-    }
-  },
-  {
-    "category": "Trending Movies",
     "director": "Destin Daniel Cretton",
     "genre": [
       "Science Fiction",
@@ -1255,7 +1258,7 @@
       "Adventure"
     ],
     "imdbRating": "8.0",
-    "imdbVotes": 10736,
+    "imdbVotes": 10347,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/462891/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "28 Jul 2026",
@@ -1272,13 +1275,39 @@
   },
   {
     "category": "Trending Movies",
+    "director": "Alyce Tzue",
+    "genre": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Adventure",
+      "Fantasy"
+    ],
+    "imdbRating": "7.2",
+    "imdbVotes": 9466,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482923/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "releaseDate": "19 Nov 2026",
+    "sliderUrl": "https://play.roarzone.net/emby/Items/482923/Images/Backdrop/0?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "status": "on",
+    "storyline": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+    "streamUrl": "https://play.roarzone.net/emby/Videos/482923/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+    "title": "Steps (2026)",
+    "headers": {
+      "referer": "https://play.roarzone.net/",
+      "origin": "",
+      "user_agent": ""
+    }
+  },
+  {
+    "category": "Trending Movies",
     "director": "Kitao Sakurai",
     "genre": [
       "Action",
       "Fantasy"
     ],
     "imdbRating": "6.2",
-    "imdbVotes": 8710,
+    "imdbVotes": 8198,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481069/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "12 Oct 2026",
@@ -1302,7 +1331,7 @@
       "Comedy"
     ],
     "imdbRating": "7.2",
-    "imdbVotes": 9345,
+    "imdbVotes": 9360,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/462882/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "13 Aug 2026",
@@ -1324,7 +1353,7 @@
       "Documentary"
     ],
     "imdbRating": "7.9",
-    "imdbVotes": 10249,
+    "imdbVotes": 10223,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480617/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "releaseDate": "15 Oct 2026",
